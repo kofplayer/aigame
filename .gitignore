@@ -1,0 +1,20 @@
+# 注意：不要在这里忽略 dist/，各游戏的分发文件需要提交
+
+# 依赖与缓存
+node_modules/
+.cache/
+*.log
+
+# 本机配置与密钥
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp

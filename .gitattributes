@@ -1,0 +1,4 @@
+* text=auto
+
+# 分发文件原样保存：不转换换行、不显示逐行差异、不计入仓库语言统计
+games/*/dist/** -text -diff linguist-generated

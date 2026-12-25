@@ -1,0 +1,16 @@
+# 本游戏不开源，这里是白名单：只有列出的文件能进仓库，防止误提交源码。
+# 以后转为开源时，删除本文件并更换 LICENSE。
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/THIRD-PARTY.md
+!/media/
+!/dist/
+
+/media/*
+!/media/*.jpg
+!/media/*.png
+
+/dist/*
+!/dist/index.html

@@ -1,3 +1,18 @@
+本仓库收录多个互相独立的游戏，许可证按目录区分：
+
+1. games/<游戏名>/ 下的全部内容，以该目录内的 LICENSE 文件为准，
+   不适用下面的 MIT 许可证。目录内没有 LICENSE 文件的，保留所有权利。
+2. 其余文件适用下面的 MIT 许可证。
+
+This repository contains several independent games, licensed per directory:
+
+1. Everything under games/<name>/ is governed by the LICENSE file in that
+   directory, NOT by the MIT License below. If a game directory has no
+   LICENSE file, all rights are reserved.
+2. All other files are licensed under the MIT License below.
+
+--------------------------------------------------------------------------------
+
 MIT License
 
 Copyright (c) 2026 kofplayer
