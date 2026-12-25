@@ -12,10 +12,14 @@
 
 ## 怎么玩
 
+**[▶ 点这里在线玩](https://kofplayer.github.io/aigame/games/canzhao/dist/)**，用 Chrome 或 Edge 打开效果最好。
+
+想离线玩的话：
+
 1. 打开 [dist/index.html](dist/index.html)，点页面右上角的下载按钮（Download raw file）。
 2. 双击下载好的 `index.html`，用 Chrome 或 Edge 打开。
 
-整个游戏就是这一个文件，约 400 KB，不需要安装，也不需要联网。浏览器需开启硬件加速，建议佩戴耳机。
+整个游戏就是这一个文件，约 400 KB，不需要安装，下载后也不需要联网。浏览器需开启硬件加速，建议佩戴耳机。
 
 ## 操作
 
